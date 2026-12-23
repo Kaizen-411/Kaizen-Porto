@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaizen411 — Portofolio Desain GFX &amp; Poster</title>
+  <meta
+    name="description"
+    content="Portofolio Kaizen411, desainer GFX dan poster karakter. Lihat karya dengan eksplorasi warna, tipografi, dan komposisi."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kaizen411 — Portofolio Desain GFX &amp; Poster" />
+  <meta
+    property="og:description"
+    content="Lihat portofolio desain GFX dan poster karakter Kaizen411, dengan eksplorasi warna, tipografi, dan komposisi."
+  />
+  <meta property="og:image" content="assets/optimized/cyrene-1.jpg" />
+  <meta property="og:image:alt" content="Poster Cyrene karya Kaizen411" />
+  <meta property="og:locale" content="id_ID" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("kaizen411-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <!-- Latar Ambient Cairan untuk Efek Refraksi Kaca -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <!-- Bagian Atas / Navigasi Melayang -->
+  <header class="header">
+    <div class="container">
+      <div class="nav glass glass-pill">
+        <a class="logo" href="#top" aria-label="Kaizen411, ke bagian atas">
+          <span class="logo-dot" aria-hidden="true"></span>
+          <span>Kaizen411.</span>
+        </a>
+
+        <div class="nav-right">
+          <nav class="nav-links" aria-label="Navigasi utama">
+            <a href="#tentang">Tentang</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+          </nav>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Ganti tema terang atau gelap"
+            title="Ganti tema"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten" class="container main-stack" tabindex="-1">
+    <!-- Perkenalan Utama -->
+    <section class="hero glass glass-card glass-interactive" aria-labelledby="hero-title">
+      <div class="hero-background" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="role-badge glass-chip">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Desainer GFX &amp; Poster</span>
+        </div>
+
+        <h1 id="hero-title">
+          Halo, saya <span class="text-gradient">Kaizen411.</span>
+        </h1>
+
+        <p class="intro">
+          GFX dan poster karakter dengan eksplorasi tipografi, warna, dan olah gambar.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#proyek">
+            <span>Lihat Proyek</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a class="btn btn-glass" href="#kontak">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="avatar-frame">
+          <img
+            class="avatar"
+            src="assets/optimized/avatar.jpg"
+            alt="Ilustrasi profil Kaizen411"
+            width="168"
+            height="168"
+            draggable="false"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang & Keahlian -->
+    <section id="tentang" class="section-block" aria-labelledby="about-title">
+      <div class="bento-about">
+        <article class="glass glass-card glass-interactive about-bio">
+          <span class="section-eyebrow">Tentang</span>
+          <h2 id="about-title">Tentang Saya</h2>
+          <p class="muted">
+            Saya membuat poster GFX bertema karakter. Saya menikmati proses menyusun tipografi, mengolah gambar, dan memilih warna agar setiap karya punya suasana yang khas.
+          </p>
+        </article>
+
+        <aside class="glass glass-card glass-interactive about-skills">
+          <span class="section-eyebrow">Fokus desain</span>
+          <h3>Keahlian &amp; software</h3>
+          <ul class="skills">
+            <li class="skill-pill glass-chip" style="--dot: #ee92b4;">
+              <span class="skill-dot" aria-hidden="true"></span>
+              <span>Komposisi</span>
+            </li>
+            <li class="skill-pill glass-chip" style="--dot: #cc5b8c;">
+              <span class="skill-dot" aria-hidden="true"></span>
+              <span>Tipografi</span>
+            </li>
+            <li class="skill-pill glass-chip" style="--dot: #8e5aa5;">
+              <span class="skill-dot" aria-hidden="true"></span>
+              <span>Olah gambar</span>
+            </li>
+            <li class="skill-pill glass-chip" style="--dot: #6086cf;">
+              <span class="skill-dot" aria-hidden="true"></span>
+              <span>Adobe Photoshop</span>
+            </li>
+            <li class="skill-pill glass-chip" style="--dot: #e979a5;">
+              <span class="skill-dot" aria-hidden="true"></span>
+              <span>Alight Motion</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Daftar Proyek -->
+    <section id="proyek" class="section-block" aria-labelledby="projects-title">
+      <div class="section-header projects-header">
+        <div>
+          <span class="section-eyebrow">Portofolio</span>
+          <h2 id="projects-title">Poster karakter</h2>
+        </div>
+        <span class="count-pill glass-chip">03 Karya</span>
+      </div>
+
+      <p class="projects-intro muted">Eksplorasi komposisi, tipografi, dan warna lewat tiga poster karakter. Pilih poster untuk melihat versi ukuran penuh.</p>
+      <div class="projects-grid">
+        <article class="project-card project-card--cyrene glass glass-card glass-interactive">
+          <div class="project-preview project-art">
+            <button class="poster-open" type="button" aria-label="Buka poster Cyrene dalam pratinjau layar penuh" data-full-src="assets/optimized/cyrene-1.jpg" data-full-alt="Poster Cyrene bernuansa pink dan ungu, dengan tipografi besar dan ilustrasi karakter">
+              <img class="poster-image" src="assets/optimized/cyrene-1.jpg" alt="" loading="lazy" decoding="async" draggable="false" />
+            </button>
+          </div>
+          <div class="project-copy">
+            <h3>Cyrene</h3>
+            <p class="muted">Palet pastel, tipografi berlapis, dan ilustrasi karakter sebagai pusat komposisi.</p>
+            <ul class="project-tags" aria-label="Karakteristik desain">
+              <li class="project-tag glass-chip">Palet pastel</li>
+              <li class="project-tag glass-chip">Tipografi</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card project-card--hutao glass glass-card glass-interactive">
+          <div class="project-preview project-art">
+            <button class="poster-open" type="button" aria-label="Buka poster Hu Tao dalam pratinjau layar penuh" data-full-src="assets/optimized/hutao-1.jpg" data-full-alt="Poster Hu Tao monokrom dengan aksen merah">
+              <img class="poster-image" src="assets/optimized/hutao-1.jpg" alt="" loading="lazy" decoding="async" draggable="false" />
+            </button>
+          </div>
+          <div class="project-copy">
+            <h3>Hu Tao</h3>
+            <p class="muted">Kontras monokrom dan aksen merah membentuk suasana yang lebih tegas.</p>
+            <ul class="project-tags" aria-label="Karakteristik desain">
+              <li class="project-tag glass-chip">Monokrom</li>
+              <li class="project-tag glass-chip">Aksen merah</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card project-card--miku glass glass-card glass-interactive">
+          <div class="project-preview project-art">
+            <button class="poster-open" type="button" aria-label="Buka poster Nakano Miku dalam pratinjau layar penuh" data-full-src="assets/optimized/nakano-miku.jpg" data-full-alt="Poster Nakano Miku dengan palet biru dan abu-abu">
+              <img class="poster-image" src="assets/optimized/nakano-miku.jpg" alt="" loading="lazy" decoding="async" draggable="false" />
+            </button>
+          </div>
+          <div class="project-copy">
+            <h3>Nakano Miku</h3>
+            <p class="muted">Palet biru dan abu-abu dengan fokus pada potret karakter dan tipografi.</p>
+            <ul class="project-tags" aria-label="Karakteristik desain">
+              <li class="project-tag glass-chip">Palet biru</li>
+              <li class="project-tag glass-chip">Potret</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section-block" aria-labelledby="contact-title">
+      <div class="contact-card glass glass-card glass-interactive">
+        <div class="contact-copy">
+          <span class="section-eyebrow">Kolaborasi</span>
+          <h2 id="contact-title">Kontak</h2>
+          <p class="muted">
+            Punya ide GFX atau butuh desain poster untuk proyek kamu? Hubungi saya lewat:
+          </p>
+        </div>
+
+        <div class="social-links">
+          <a class="social-pill glass-chip" href="https://www.tiktok.com/@kaizenn411" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.2 3v12.1a3.9 3.9 0 1 1-3.9-3.9"></path>
+              <path d="M14.2 3c.3 2.5 1.8 4.2 4.3 4.7"></path>
+              <path d="M10.3 11.2a2.2 2.2 0 1 0 2.2 2.2V3"></path>
+            </svg>
+            <span>TikTok</span>
+          </a>
+
+          <a class="social-pill glass-chip" href="https://www.instagram.com/kaizen_411/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Kaizen411. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+      <a class="back-to-top glass-chip" href="#" aria-label="Kembali ke atas">
+        <span>Ke atas</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <dialog class="poster-dialog" id="poster-dialog" aria-labelledby="poster-dialog-title">
+    <div class="poster-dialog-inner">
+      <div class="poster-dialog-frame">
+        <h2 class="visually-hidden" id="poster-dialog-title">Pratinjau poster</h2>
+        <button class="poster-dialog-close" id="poster-dialog-close" type="button" aria-label="Tutup pratinjau poster">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 6-12 12"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+        <div class="poster-dialog-media">
+          <img class="poster-dialog-image" id="poster-dialog-image" alt="" draggable="false" />
+          <span class="poster-watermark" aria-hidden="true">KAIZEN411</span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+      var currentYear = document.getElementById("current-year");
+      var themeTransitionTimer;
+
+      if (currentYear) currentYear.textContent = new Date().getFullYear();
+
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var current = root.getAttribute("data-theme") || "light";
+          var next = current === "dark" ? "light" : "dark";
+          root.classList.add("theme-transitioning");
+          root.setAttribute("data-theme", next);
+          window.clearTimeout(themeTransitionTimer);
+          themeTransitionTimer = window.setTimeout(function () {
+            root.classList.remove("theme-transitioning");
+          }, 450);
+          try {
+            localStorage.setItem("kaizen411-theme", next);
+          } catch (e) {}
+        });
+      }
+
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+        var revealThreshold = 0.12;
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.intersectionRatio >= revealThreshold) {
+              entry.target.classList.add("is-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: revealThreshold });
+
+        document.querySelectorAll(".section-block").forEach(function (section) {
+          section.classList.add("scroll-reveal");
+          var bounds = section.getBoundingClientRect();
+          if (bounds.bottom > 0 && bounds.top < window.innerHeight) {
+            section.classList.add("is-visible", "no-reveal");
+          }
+          revealObserver.observe(section);
+        });
+      }
+
+      var projectsGrid = document.querySelector(".projects-grid");
+      var posterDialog = document.getElementById("poster-dialog");
+      var posterDialogImage = document.getElementById("poster-dialog-image");
+      var closePosterDialog = document.getElementById("poster-dialog-close");
+
+      document.addEventListener("contextmenu", function (event) {
+        if (event.target.closest("img, .hero, .hero-background, .avatar-frame, .project-art, .poster-dialog-frame")) {
+          event.preventDefault();
+        }
+      });
+
+      document.addEventListener("dragstart", function (event) {
+        if (event.target.closest("img")) event.preventDefault();
+      });
+
+      if (projectsGrid && posterDialog && posterDialogImage && closePosterDialog) {
+        projectsGrid.addEventListener("click", function (event) {
+          var previewButton = event.target.closest(".poster-open");
+          if (!previewButton || !projectsGrid.contains(previewButton)) return;
+
+          posterDialogImage.src = previewButton.getAttribute("data-full-src");
+          posterDialogImage.alt = previewButton.getAttribute("data-full-alt");
+          posterDialog.showModal();
+        });
+
+        closePosterDialog.addEventListener("click", function () {
+          posterDialog.close();
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && posterDialog.open) {
+            event.preventDefault();
+            posterDialog.close();
+          }
+        });
+
+        posterDialog.addEventListener("click", function (event) {
+          if (event.target === posterDialog) posterDialog.close();
+        });
+
+      }
+
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var cards = document.querySelectorAll(".glass-interactive");
+        cards.forEach(function (card) {
+          card.addEventListener("pointermove", function (e) {
+            if (e.pointerType !== "mouse") return;
+            var rect = card.getBoundingClientRect();
+            var x = e.clientX - rect.left;
+            var y = e.clientY - rect.top;
+            card.style.setProperty("--mouse-x", x + "px");
+            card.style.setProperty("--mouse-y", y + "px");
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
